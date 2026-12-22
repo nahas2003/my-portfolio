@@ -1,0 +1,10 @@
+
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://muhammednahas.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
