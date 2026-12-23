@@ -1,16 +1,15 @@
-
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
-          "value": "muhammed-nahas\\.vercel\\.app"
+          "value": "^muhammed-nahas\\.vercel\\.app$"
         }
       ],
-      "destination": "https://muhammednahas.vercel.app/:path*",
+      "destination": "https://muhammednahas.vercel.app/$1",
       "permanent": true
     }
   ]
